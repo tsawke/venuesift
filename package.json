@@ -1,0 +1,12 @@
+{
+  "name": "venuesift",
+  "private": true,
+  "description": "Browser tests for VenueSift",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

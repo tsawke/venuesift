@@ -1,0 +1,37 @@
+{
+  "synced": 1767225600,
+  "rows": [
+    {
+      "id": "AI/example",
+      "type": "c",
+      "sub": "AI",
+      "title": "EXAMPLE",
+      "description": "Example Conference on Computing",
+      "ccf": "A",
+      "core": "N",
+      "thcpl": "N",
+      "editions": [],
+      "rates": [
+        {
+          "year": 2024,
+          "submitted": 120,
+          "accepted": 30,
+          "rate": 0.25,
+          "source": "https://example.org/stats"
+        }
+      ]
+    },
+    {
+      "id": "SE/sample",
+      "type": "c",
+      "sub": "SE",
+      "title": "PENDING",
+      "description": "Sample Symposium on Software",
+      "ccf": "C",
+      "core": "N",
+      "thcpl": "N",
+      "editions": [],
+      "rates": []
+    }
+  ]
+}

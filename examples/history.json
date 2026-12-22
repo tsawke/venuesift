@@ -1,0 +1,66 @@
+{
+  "AI/example": [
+    {
+      "year": 2030,
+      "timezone": "PT",
+      "place": "Example City",
+      "date": "November 2-4, 2030",
+      "start": "2030-11-02",
+      "link": "https://example.org/2030",
+      "archive": false,
+      "timeline": [
+        {
+          "abstract_deadline": "2030-05-03 09:00:00",
+          "deadline": "2030-05-10 09:00:00",
+          "rebuttal_deadline": "2030-06-09 12:00:00",
+          "decision_deadline": "2030-06-22"
+        },
+        {
+          "deadline": "2030-07-14 10:00:00",
+          "decision_deadline": "2030-09-08"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "timezone": "AoE",
+      "place": "Sample Bay",
+      "date": "October 4-6, 2024",
+      "start": "2024-10-04",
+      "link": "https://example.org/2024",
+      "timeline": [
+        {
+          "deadline": "2024-04-12 23:59:59"
+        }
+      ]
+    }
+  ],
+  "SE/sample": [
+    {
+      "year": 2031,
+      "timezone": "UTC",
+      "date": "TBD",
+      "place": "TBD",
+      "link": "https://example.org/pending",
+      "archive": false,
+      "timeline": [
+        {
+          "deadline": "TBD"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "timezone": "UTC",
+      "date": "June 8, 2023",
+      "start": "2023-06-08",
+      "place": "Example Town",
+      "link": "https://example.org/software",
+      "timeline": [
+        {
+          "deadline": "2023-01-10"
+        }
+      ]
+    }
+  ]
+}

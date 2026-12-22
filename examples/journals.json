@@ -1,0 +1,75 @@
+[
+  {
+    "id": "sample-rounds",
+    "type": "j",
+    "title": "Sample Journal of Computing",
+    "abbr": "DEMO",
+    "issn": [],
+    "publisher": "Example Press",
+    "subjects": [
+      "AI"
+    ],
+    "ccf": "B",
+    "cas": "2",
+    "casRank": "2",
+    "casField": "计算机科学",
+    "casTop": true,
+    "xr": "2",
+    "xrField": "计算机科学",
+    "xrTop": false,
+    "jcr": [
+      "Q1"
+    ],
+    "jcrSub": [
+      [
+        "Example methods",
+        "Q1",
+        "3/26"
+      ]
+    ],
+    "impact": "4.2",
+    "oa": true
+  },
+  {
+    "id": "sample-rolling",
+    "type": "j",
+    "title": "Sample Journal of Systems",
+    "abbr": "ROLL",
+    "issn": [],
+    "publisher": "Example Press",
+    "subjects": [
+      "DS"
+    ],
+    "ccf": "C",
+    "cas": "2",
+    "casRank": "2",
+    "casField": "工程技术",
+    "casTop": false,
+    "xr": "1",
+    "xrField": "工程技术",
+    "xrTop": true,
+    "jcr": [
+      "Q2"
+    ],
+    "jcrSub": [
+      [
+        "Example systems",
+        "Q2",
+        "8/24"
+      ]
+    ],
+    "impact": "2.5"
+  },
+  {
+    "id": "sample-regular",
+    "type": "j",
+    "title": "Sample Review of Networks",
+    "abbr": "SNET",
+    "issn": [],
+    "publisher": "Example Press",
+    "subjects": [
+      "NW"
+    ],
+    "ccf": "N"
+  }
+]

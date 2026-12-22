@@ -1,0 +1,41 @@
+{
+  "sample-rounds": {
+    "mode": "rounds",
+    "url": "https://example.org/journal",
+    "calls": [
+      [
+        "Autumn call",
+        "https://example.org/autumn",
+        {
+          "start": "2030-09-01",
+          "paper": "2030-10-09T23:59:00-10:00",
+          "decision": "2030-11-27",
+          "revision": "2030-12-10"
+        }
+      ],
+      [
+        "Spring call",
+        "https://example.org/spring",
+        {
+          "paper": "2030-03-18T23:59:00+08:00",
+          "decision": "2030-04-25"
+        }
+      ],
+      [
+        "Special issue on sample systems",
+        "https://example.org/issue",
+        {
+          "issue": "2024-03-18"
+        }
+      ]
+    ]
+  },
+  "sample-rolling": {
+    "mode": "rolling",
+    "url": "https://example.org/rolling"
+  },
+  "sample-regular": {
+    "mode": "regular",
+    "url": "https://example.org/regular"
+  }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f8fc" />
+    <meta
+      name="description"
+      content="Compare journal rankings and track journal and conference deadlines."
+    />
+    <title>VenueSift | Journals &amp; Conferences</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="preload" as="font" type="font/woff2" href="/inter.woff2" crossorigin />
+    <link rel="stylesheet" href="/style.css?v=sift1" />
+    <script defer src="/icons.js"></script>
+    <script defer src="/main.js?v=sift2"></script>
+  </head>
+  <body>
+    <header><div class="wrap" id="nav"></div></header>
+    <div class="hero">
+      <canvas aria-hidden="true" id="ribbon"></canvas>
+      <div class="wrap">
+        <div class="heading">
+          <h1></h1>
+          <span id="sample" class="tag C" hidden></span>
+          <span id="tally"></span>
+        </div>
+        <div class="search">
+          <span id="magnify"></span><input id="q" type="search" autocomplete="off" maxlength="120" /><kbd
+            >/</kbd
+          >
+        </div>
+      </div>
+    </div>
+    <main class="wrap">
+      <div id="shade"></div>
+      <aside id="filters"></aside>
+      <section class="main">
+        <div id="tools"></div>
+        <div id="active"></div>
+        <span id="status" role="status" class="sr"></span>
+        <div id="list"><div class="loading"></div></div>
+        <div id="pages"></div>
+      </section>
+    </main>
+    <footer class="wrap" id="foot"></footer>
+    <dialog id="panel"></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
