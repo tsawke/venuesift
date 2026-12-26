@@ -624,7 +624,7 @@ function results() {
         : '');
   }
   $('foot').innerHTML =
-    `<span>VenueSift &nbsp; / &nbsp; ${t('本地目录', 'Local directory')}</span>${button('about', t('数据来源与说明', 'Data sources'))}${button('connect', t('MCP 待定', 'MCP (TBD)'))}${link('https://github.com/tsawke/venuesift/discussions', t('社区讨论', 'GitHub Discussions'))}`;
+    `<span>VenueSift &nbsp; / &nbsp; ${t('本地目录', 'Local directory')}</span>${button('about', t('数据来源与说明', 'Data sources'))}${button('connect', t('MCP 待定', 'MCP (TBD)'))}${link('https://github.com/KiyaLab/venuesift/discussions', t('社区讨论', 'GitHub Discussions'))}`;
 }
 async function fetchJSON(path, signal) {
   const resp = await fetch(path, { signal });
@@ -1213,7 +1213,7 @@ function about() {
       '随附的期刊、会议、评级和日期均为虚构示例。使用真实记录前，请核对来源和使用权限。',
       'The bundled venues, rankings and dates are fictional. Check your sources and permissions before using other records.',
     ) + '</p><div class="actions">' +
-      urlBtn('https://github.com/tsawke/venuesift', 'GitHub') +
+      urlBtn('https://github.com/KiyaLab/venuesift', 'GitHub') +
       urlBtn('https://github.com/ccfddl/ccf-deadlines', 'CCFDDL') +
       '<a href="/CCFDDL-LICENSE.txt">CCFDDL license</a></div>',
   );

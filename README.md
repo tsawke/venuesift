@@ -53,7 +53,7 @@ Use **Subscribe** to download an iCalendar file, copy a calendar subscription li
 
 The open-source edition includes the browser interface, Python server and [five fictional venues](examples/). It runs without an account, API key or remote data feed. Real listings and email delivery are available on the [live site](https://venuesift.com/). The public repository excludes production data, subscriber records and deployment configuration.
 
-[Download the latest release](https://github.com/tsawke/venuesift/releases/latest) and install Python 3.11 or later. Extract the archive, open a terminal in the folder containing `app.py` and run these commands.
+[Download the latest release](https://github.com/KiyaLab/venuesift/releases/latest) and install Python 3.11 or later. Extract the archive, open a terminal in the folder containing `app.py` and run these commands.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -68,7 +68,7 @@ To use your own records, copy the four files in [examples](examples/) to a separ
 
 ## Development and feedback
 
-[Discussions](https://github.com/tsawke/venuesift/discussions) | [Test results](https://github.com/tsawke/venuesift/actions/workflows/ci.yml) | [Changelog](CHANGELOG.md)
+[Discussions](https://github.com/KiyaLab/venuesift/discussions) | [Test results](https://github.com/KiyaLab/venuesift/actions/workflows/ci.yml) | [Changelog](CHANGELOG.md)
 
 Run `python -m unittest discover -s tests -v` for directory, calendar and packaging tests. For desktop and mobile browser tests, install Node.js 24 and Google Chrome, then run `npm ci --ignore-scripts` and `npm test`. The browser tests start a temporary local server with the fictional records.
 
