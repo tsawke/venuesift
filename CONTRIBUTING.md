@@ -2,7 +2,7 @@
 
 ## Report a correction
 
-Start a [discussion](https://github.com/tsawke/venuesift/discussions) in English or Chinese or open a [date correction issue](https://github.com/tsawke/venuesift/issues/new?template=date.md). Give the full name, year, track and stage. Keep private links, personal messages and manuscripts out of public posts.
+Start a [discussion](https://github.com/KiyaLab/venuesift/discussions) in English or Chinese or open a [date correction issue](https://github.com/KiyaLab/venuesift/issues/new?template=date.md). Give the full name, year, track and stage. Keep private links, personal messages and manuscripts out of public posts.
 
 Start from a journal's author instructions or the official call for the exact track. Record the source URL, the cutoff as printed, the applicable time zone, and the date you checked it. Summarize the facts in your own words.
 
@@ -44,7 +44,7 @@ Stage only intended files, inspect `git diff --cached` and run `python scripts/r
 
 ## Publish a version
 
-Maintainers add a dated section to [CHANGELOG.md](CHANGELOG.md), merge it into `main` and wait for [the checks](https://github.com/tsawke/venuesift/actions/workflows/ci.yml) to pass. Build locally with `python scripts/release.py --tag vX.Y.Z`, substituting the new numeric version. Review the source archive and its SHA-256 checksum in `dist/`.
+Maintainers add a dated section to [CHANGELOG.md](CHANGELOG.md), merge it into `main` and wait for [the checks](https://github.com/KiyaLab/venuesift/actions/workflows/ci.yml) to pass. Build locally with `python scripts/release.py --tag vX.Y.Z`, substituting the new numeric version. Review the source archive and its SHA-256 checksum in `dist/`.
 
 Push a new `vX.Y.Z` tag at the reviewed commit on `main`. GitHub Actions reruns the tests, checks the tag against the changelog and publishes a GitHub Release with the archive and `SHA256SUMS.txt`. Only the publishing job gets repository write access. This workflow has no production deployment step.
 

@@ -6,4 +6,4 @@ VenueSift's first public source release includes the Python directory server and
 
 Download `venuesift-v1.0.0.zip`, extract it and run `python -m pip install -r requirements.txt` followed by `python app.py` with Python 3.11 or later. Open [the local directory](http://127.0.0.1:8764/). The accompanying `SHA256SUMS.txt` lets you verify the archive.
 
-The package contains fictional data only. For real listings use [VenueSift](https://venuesift.com/). See the [MIT License](https://github.com/tsawke/venuesift/blob/v1.0.0/LICENSE) and [third-party notices](https://github.com/tsawke/venuesift/blob/v1.0.0/THIRD_PARTY_NOTICES.md).
+The package contains fictional data only. For real listings use [VenueSift](https://venuesift.com/). See the [MIT License](https://github.com/KiyaLab/venuesift/blob/v1.0.0/LICENSE) and [third-party notices](https://github.com/KiyaLab/venuesift/blob/v1.0.0/THIRD_PARTY_NOTICES.md).
